@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Port Killer
+Comment=Find and kill processes using network ports
+Comment[fr]=Trouver et tuer les processus utilisant des ports réseau
+Exec=/opt/linux-port-killer/run.sh
+Icon=linux-port-killer
+Terminal=false
+Type=Application
+Categories=Development;Network;System;Utility;
+Keywords=port;kill;process;network;tcp;
+StartupNotify=true
+StartupWMClass=linux-port-killer
